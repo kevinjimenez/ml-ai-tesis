@@ -1,0 +1,44 @@
+
+banana_disease_classifier/wandb/
+banana_disease_classifier/checkpoints/
+banana_disease_classifier/outputs/
+banana_disease_classifier/logs/
+
+# Modelos entrenados
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.pt
+*.pth
+
+# Entornos virtuales
+venv/
+venv_tf/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.Python
+pyvenv.cfg
+pip-selfcheck.json
+
+# Archivos de log y temporales
+*.log
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+bin/
+lib/
+shared/
+share/
+etc/

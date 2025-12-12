@@ -1,0 +1,881 @@
+======================================================================
+INICIANDO ENTRENAMIENTO
+======================================================================
+Épocas: 50
+Device: cuda
+Mixed Precision: True
+Gradient Accumulation: 1 steps
+======================================================================
+
+Epoch 1 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/banana_disease_classifier/training/trainer.py:140: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.use_amp):
+Epoch 1 [Train]:  22%|█████████▌                                  | 5/23 [00:06<00:11,  1.52it/s, loss=1.32, acc=35.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 1 [Train]:  48%|████████████████████▌                      | 11/23 [00:07<00:02,  5.15it/s, loss=1.31, acc=36.36%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 1 [Train]: 100%|███████████████████████████████████████████| 23/23 [00:10<00:00,  2.20it/s, loss=1.24, acc=41.98%]
+Epoch 1 [Val]:  29%|█████████████▏                               | 7/24 [00:01<00:02,  6.97it/s, loss=0.155, acc=89.29%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 1 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  8.39it/s, loss=0.634, acc=88.12%]
+
+Época 1/50
+  Train Loss: 1.2430 | Train Acc: 41.98%
+  Val Loss: 0.6343 | Val Acc: 88.12%
+  LR: 9.99e-05
+  ✓ Mejor modelo guardado (Acc: 88.12%)
+Epoch 2 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 2 [Train]:   4%|█▉                                          | 1/23 [00:01<00:33,  1.54s/it, loss=0.98, acc=56.25%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 2 [Train]:   9%|███▋                                       | 2/23 [00:01<00:14,  1.41it/s, loss=0.958, acc=57.81%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 2 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  5.26it/s, loss=0.651, acc=76.49%]
+Epoch 2 [Val]:  29%|████████████▊                               | 7/24 [00:01<00:02,  8.30it/s, loss=0.0264, acc=97.66%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 2 [Val]:  38%|████████████████▌                           | 9/24 [00:01<00:01,  9.48it/s, loss=0.0309, acc=97.57%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 2 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  9.65it/s, loss=0.169, acc=95.82%]
+
+Época 2/50
+  Train Loss: 0.6511 | Train Acc: 76.49%
+  Val Loss: 0.1692 | Val Acc: 95.82%
+  LR: 9.96e-05
+  ✓ Mejor modelo guardado (Acc: 95.82%)
+Epoch 3 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 3 [Train]:  35%|██████████████▉                            | 8/23 [00:02<00:03,  3.84it/s, loss=0.451, acc=82.81%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 3 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  4.61it/s, loss=0.442, acc=85.87%]
+Epoch 3 [Val]:  38%|████████████████▉                            | 9/24 [00:01<00:01,  9.23it/s, loss=0.078, acc=92.01%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 3 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  9.40it/s, loss=0.182, acc=94.74%]
+
+Época 3/50
+  Train Loss: 0.4423 | Train Acc: 85.87%
+  Val Loss: 0.1821 | Val Acc: 94.74%
+  LR: 9.91e-05
+Epoch 4 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 4 [Train]:  13%|█████▌                                     | 3/23 [00:01<00:07,  2.79it/s, loss=0.267, acc=93.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 4 [Train]:  43%|██████████████████▎                       | 10/23 [00:02<00:01,  6.70it/s, loss=0.333, acc=90.31%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 4 [Train]:  57%|███████████████████████▋                  | 13/23 [00:02<00:01,  7.01it/s, loss=0.354, acc=89.42%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 4 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  5.64it/s, loss=0.321, acc=90.49%]
+Epoch 4 [Val]:  38%|████████████████▌                           | 9/24 [00:01<00:01,  9.34it/s, loss=0.0282, acc=97.22%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 4 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  9.60it/s, loss=0.145, acc=95.95%]
+
+Época 4/50
+  Train Loss: 0.3207 | Train Acc: 90.49%
+  Val Loss: 0.1448 | Val Acc: 95.95%
+  LR: 9.84e-05
+  ✓ Mejor modelo guardado (Acc: 95.95%)
+Epoch 5 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 5 [Train]:  26%|███████████▏                               | 6/23 [00:02<00:03,  4.90it/s, loss=0.336, acc=89.58%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 5 [Train]:  30%|█████████████                              | 7/23 [00:02<00:02,  5.41it/s, loss=0.333, acc=89.73%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 5 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:05<00:00,  4.30it/s, loss=0.319, acc=90.62%]
+Epoch 5 [Val]:  29%|████████████▊                               | 7/24 [00:01<00:02,  8.13it/s, loss=0.0423, acc=94.53%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 5 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  9.60it/s, loss=0.125, acc=97.03%]
+
+Época 5/50
+  Train Loss: 0.3192 | Train Acc: 90.62%
+  Val Loss: 0.1249 | Val Acc: 97.03%
+  LR: 9.76e-05
+  ✓ Mejor modelo guardado (Acc: 97.03%)
+Epoch 6 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 6 [Train]:  35%|██████████████▉                            | 8/23 [00:02<00:02,  6.26it/s, loss=0.269, acc=90.62%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 6 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  5.37it/s, loss=0.286, acc=91.03%]
+Epoch 6 [Val]:  38%|████████████████▌                           | 9/24 [00:01<00:01,  9.25it/s, loss=0.0218, acc=98.26%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 6 [Val]: 100%|███████████████████████████████████████████| 24/24 [00:02<00:00,  9.52it/s, loss=0.0633, acc=99.06%]
+
+Época 6/50
+  Train Loss: 0.2861 | Train Acc: 91.03%
+  Val Loss: 0.0633 | Val Acc: 99.06%
+  LR: 9.65e-05
+  ✓ Mejor modelo guardado (Acc: 99.06%)
+Epoch 7 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 7 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  5.15it/s, loss=0.232, acc=93.61%]
+Epoch 7 [Val]:  29%|████████████▊                               | 7/24 [00:01<00:02,  8.04it/s, loss=0.0132, acc=98.83%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 7 [Val]: 100%|███████████████████████████████████████████| 24/24 [00:02<00:00,  9.58it/s, loss=0.0567, acc=98.92%]
+
+Época 7/50
+  Train Loss: 0.2325 | Train Acc: 93.61%
+  Val Loss: 0.0567 | Val Acc: 98.92%
+  LR: 9.52e-05
+Epoch 8 [Train]:   0%|                                                                           | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 8 [Train]:  22%|█████████▎                                 | 5/23 [00:01<00:03,  4.61it/s, loss=0.329, acc=91.25%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 8 [Train]:  74%|███████████████████████████████           | 17/23 [00:03<00:00,  7.92it/s, loss=0.236, acc=93.20%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 8 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:03<00:00,  5.90it/s, loss=0.258, acc=92.80%]
+Epoch 8 [Val]:  29%|████████████▊                               | 7/24 [00:01<00:02,  8.29it/s, loss=0.0159, acc=98.83%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 8 [Val]: 100%|███████████████████████████████████████████| 24/24 [00:02<00:00,  9.69it/s, loss=0.0571, acc=99.06%]
+
+Época 8/50
+  Train Loss: 0.2582 | Train Acc: 92.80%
+  Val Loss: 0.0571 | Val Acc: 99.06%
+  LR: 9.38e-05
+Epoch 9 [Train]:  22%|█████████▎                                 | 5/23 [00:01<00:03,  4.63it/s, loss=0.234, acc=92.50%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 9 [Train]:  26%|███████████▏                               | 6/23 [00:01<00:03,  5.43it/s, loss=0.206, acc=93.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 9 [Train]:  43%|██████████████████▎                       | 10/23 [00:02<00:01,  7.16it/s, loss=0.255, acc=93.12%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 9 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  5.04it/s, loss=0.248, acc=93.48%]
+Epoch 9 [Val]:  29%|████████████▎                             | 7/24 [00:01<00:02,  6.41it/s, loss=0.00236, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 9 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  8.03it/s, loss=0.104, acc=97.17%]
+
+Época 9/50
+  Train Loss: 0.2479 | Train Acc: 93.48%
+  Val Loss: 0.1041 | Val Acc: 97.17%
+  LR: 9.22e-05
+Epoch 10 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 10 [Train]:   9%|███▋                                      | 2/23 [00:01<00:11,  1.79it/s, loss=0.668, acc=81.25%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 10 [Train]:  35%|██████████████▌                           | 8/23 [00:02<00:02,  6.20it/s, loss=0.341, acc=89.84%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 10 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.57it/s, loss=0.344, acc=88.86%]
+Epoch 10 [Val]:  38%|████████████████▏                          | 9/24 [00:01<00:01,  9.31it/s, loss=0.0398, acc=95.83%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 10 [Val]: 100%|████████████████████████████████████████████| 24/24 [00:02<00:00,  9.28it/s, loss=0.12, acc=96.63%]
+
+Época 10/50
+  Train Loss: 0.3443 | Train Acc: 88.86%
+  Val Loss: 0.1204 | Val Acc: 96.63%
+  LR: 9.05e-05
+Epoch 11 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 11 [Train]:  35%|██████████████▉                            | 8/23 [00:02<00:02,  6.22it/s, loss=0.19, acc=94.92%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 11 [Train]:  70%|████████████████████████████▌            | 16/23 [00:03<00:00,  7.67it/s, loss=0.204, acc=93.95%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 11 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.71it/s, loss=0.215, acc=93.89%]
+Epoch 11 [Val]:  21%|████████▊                                 | 5/24 [00:01<00:02,  6.39it/s, loss=0.00364, acc=99.48%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 11 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  8.11it/s, loss=0.0632, acc=97.84%]
+
+Época 11/50
+  Train Loss: 0.2147 | Train Acc: 93.89%
+  Val Loss: 0.0632 | Val Acc: 97.84%
+  LR: 8.85e-05
+Epoch 12 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 12 [Train]:   9%|███▋                                      | 2/23 [00:01<00:11,  1.76it/s, loss=0.117, acc=95.31%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 12 [Train]:  22%|█████████▏                                | 5/23 [00:01<00:03,  4.53it/s, loss=0.133, acc=95.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 12 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.59it/s, loss=0.151, acc=95.24%]
+Epoch 12 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.38it/s, loss=0.00871, acc=99.69%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 12 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.54it/s, loss=0.0276, acc=99.60%]
+
+Época 12/50
+  Train Loss: 0.1505 | Train Acc: 95.24%
+  Val Loss: 0.0276 | Val Acc: 99.60%
+  LR: 8.65e-05
+  ✓ Mejor modelo guardado (Acc: 99.60%)
+Epoch 13 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 13 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.36it/s, loss=0.174, acc=96.06%]
+Epoch 13 [Val]:  38%|████████████████▌                           | 9/24 [00:01<00:01,  8.93it/s, loss=0.013, acc=98.96%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 13 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  8.05it/s, loss=0.0315, acc=99.60%]
+
+Época 13/50
+  Train Loss: 0.1743 | Train Acc: 96.06%
+  Val Loss: 0.0315 | Val Acc: 99.60%
+  LR: 8.42e-05
+Epoch 14 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 14 [Train]:  22%|█████████▏                                | 5/23 [00:02<00:05,  3.46it/s, loss=0.155, acc=96.25%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 14 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  4.73it/s, loss=0.189, acc=95.79%]
+Epoch 14 [Val]:  38%|████████████████▏                          | 9/24 [00:01<00:01,  9.03it/s, loss=0.0222, acc=97.92%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 14 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.25it/s, loss=0.0323, acc=99.19%]
+
+Época 14/50
+  Train Loss: 0.1889 | Train Acc: 95.79%
+  Val Loss: 0.0323 | Val Acc: 99.19%
+  LR: 8.19e-05
+Epoch 15 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 15 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.67it/s, loss=0.166, acc=95.24%]
+Epoch 15 [Val]:  29%|████████████▎                             | 7/24 [00:01<00:02,  8.24it/s, loss=0.00687, acc=99.22%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 15 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  8.28it/s, loss=0.0319, acc=99.06%]
+
+Época 15/50
+  Train Loss: 0.1661 | Train Acc: 95.24%
+  Val Loss: 0.0319 | Val Acc: 99.06%
+  LR: 7.94e-05
+Epoch 16 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 16 [Train]:  30%|████████████▊                             | 7/23 [00:01<00:02,  6.10it/s, loss=0.254, acc=93.30%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 16 [Train]:  61%|████████████████████████▉                | 14/23 [00:02<00:01,  7.89it/s, loss=0.224, acc=94.20%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 16 [Train]:  78%|████████████████████████████████         | 18/23 [00:03<00:00,  8.01it/s, loss=0.217, acc=93.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 16 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:03<00:00,  5.91it/s, loss=0.202, acc=94.16%]
+Epoch 16 [Val]:  29%|████████████▌                              | 7/24 [00:01<00:02,  7.76it/s, loss=0.0072, acc=99.22%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 16 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.36it/s, loss=0.0547, acc=98.65%]
+
+Época 16/50
+  Train Loss: 0.2023 | Train Acc: 94.16%
+  Val Loss: 0.0547 | Val Acc: 98.65%
+  LR: 7.68e-05
+Epoch 17 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 17 [Train]:   4%|█▊                                         | 1/23 [00:01<00:26,  1.19s/it, loss=0.13, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 17 [Train]:  26%|██████████▉                               | 6/23 [00:01<00:03,  5.41it/s, loss=0.117, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 17 [Train]:  30%|████████████▊                             | 7/23 [00:01<00:02,  6.11it/s, loss=0.111, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 17 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.63it/s, loss=0.188, acc=94.16%]
+Epoch 17 [Val]:  29%|████████████▌                              | 7/24 [00:01<00:02,  8.16it/s, loss=0.0229, acc=97.27%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 17 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.63it/s, loss=0.0327, acc=99.06%]
+
+Época 17/50
+  Train Loss: 0.1884 | Train Acc: 94.16%
+  Val Loss: 0.0327 | Val Acc: 99.06%
+  LR: 7.41e-05
+Epoch 18 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 18 [Train]:   9%|███▋                                      | 2/23 [00:01<00:16,  1.29it/s, loss=0.269, acc=93.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 18 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:05<00:00,  4.56it/s, loss=0.147, acc=94.84%]
+Epoch 18 [Val]:  38%|████████████████▏                          | 9/24 [00:01<00:01,  9.34it/s, loss=0.0213, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 18 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.56it/s, loss=0.0305, acc=98.52%]
+
+Época 18/50
+  Train Loss: 0.1473 | Train Acc: 94.84%
+  Val Loss: 0.0305 | Val Acc: 98.52%
+  LR: 7.13e-05
+Epoch 19 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 19 [Train]:   4%|█▊                                        | 1/23 [00:01<00:23,  1.09s/it, loss=0.186, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 19 [Train]:   9%|███▋                                      | 2/23 [00:01<00:10,  1.92it/s, loss=0.145, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 19 [Train]:  17%|███████▎                                  | 4/23 [00:01<00:04,  3.89it/s, loss=0.111, acc=97.66%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 19 [Train]:  22%|█████████▏                                | 5/23 [00:01<00:03,  4.78it/s, loss=0.163, acc=95.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 19 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:03<00:00,  5.87it/s, loss=0.183, acc=95.79%]
+Epoch 19 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.49it/s, loss=0.00609, acc=99.65%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 19 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.73it/s, loss=0.0182, acc=99.60%]
+
+Época 19/50
+  Train Loss: 0.1833 | Train Acc: 95.79%
+  Val Loss: 0.0182 | Val Acc: 99.60%
+  LR: 6.84e-05
+Epoch 20 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 20 [Train]:  22%|████████▉                                | 5/23 [00:01<00:03,  4.79it/s, loss=0.0952, acc=96.25%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 20 [Train]:  26%|███████████▏                               | 6/23 [00:01<00:03,  5.39it/s, loss=0.11, acc=95.83%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 20 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.19it/s, loss=0.152, acc=95.52%]
+Epoch 20 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.20it/s, loss=0.00483, acc=99.65%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 20 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.50it/s, loss=0.0124, acc=99.87%]
+
+Época 20/50
+  Train Loss: 0.1521 | Train Acc: 95.52%
+  Val Loss: 0.0124 | Val Acc: 99.87%
+  LR: 6.55e-05
+  ✓ Mejor modelo guardado (Acc: 99.87%)
+Epoch 21 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 21 [Train]:  17%|███████▎                                  | 4/23 [00:01<00:05,  3.22it/s, loss=0.116, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 21 [Train]:  65%|██████████████████████████▋              | 15/23 [00:03<00:01,  7.68it/s, loss=0.117, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 21 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.34it/s, loss=0.121, acc=96.88%]
+Epoch 21 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.25it/s, loss=0.00426, acc=99.65%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 21 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.54it/s, loss=0.0123, acc=99.87%]
+
+Época 21/50
+  Train Loss: 0.1207 | Train Acc: 96.88%
+  Val Loss: 0.0123 | Val Acc: 99.87%
+  LR: 6.25e-05
+Epoch 22 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 22 [Train]:  13%|█████▎                                   | 3/23 [00:01<00:07,  2.78it/s, loss=0.0962, acc=98.96%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 22 [Train]:  61%|████████████████████████▉                | 14/23 [00:03<00:02,  4.22it/s, loss=0.123, acc=97.32%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 22 [Train]: 100%|██████████████████████████████████████████| 23/23 [00:04<00:00,  4.65it/s, loss=0.12, acc=97.15%]
+Epoch 22 [Val]:  33%|█████████████▋                           | 8/24 [00:01<00:01,  8.56it/s, loss=0.00141, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 22 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  9.36it/s, loss=0.00993, acc=100.00%]
+
+Época 22/50
+  Train Loss: 0.1198 | Train Acc: 97.15%
+  Val Loss: 0.0099 | Val Acc: 100.00%
+  LR: 5.94e-05
+  ✓ Mejor modelo guardado (Acc: 100.00%)
+Epoch 23 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 23 [Train]:  43%|█████████████████▊                       | 10/23 [00:02<00:01,  7.09it/s, loss=0.103, acc=98.12%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 23 [Train]:  48%|███████████████████▏                    | 11/23 [00:02<00:01,  7.32it/s, loss=0.0966, acc=98.30%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 23 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.48it/s, loss=0.169, acc=96.60%]
+Epoch 23 [Val]:  29%|████████████▎                             | 7/24 [00:01<00:02,  8.19it/s, loss=0.00756, acc=98.83%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 23 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.33it/s, loss=0.00771, acc=98.96%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 23 [Val]: 100%|███████████████████████████████████████████| 24/24 [00:02<00:00,  9.58it/s, loss=0.015, acc=99.60%]
+
+Época 23/50
+  Train Loss: 0.1687 | Train Acc: 96.60%
+  Val Loss: 0.0150 | Val Acc: 99.60%
+  LR: 5.63e-05
+Epoch 24 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 24 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.26it/s, loss=0.153, acc=95.92%]
+Epoch 24 [Val]:  38%|███████████████▍                         | 9/24 [00:01<00:01,  9.22it/s, loss=0.00174, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 24 [Val]: 100%|██████████████████████████████████████████| 24/24 [00:02<00:00,  9.50it/s, loss=0.0133, acc=99.87%]
+
+Época 24/50
+  Train Loss: 0.1534 | Train Acc: 95.92%
+  Val Loss: 0.0133 | Val Acc: 99.87%
+  LR: 5.32e-05
+Epoch 25 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 25 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:03<00:00,  5.80it/s, loss=0.136, acc=96.47%]
+Epoch 25 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.40it/s, loss=0.0015, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 25 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  9.58it/s, loss=0.00737, acc=100.00%]
+
+Época 25/50
+  Train Loss: 0.1362 | Train Acc: 96.47%
+  Val Loss: 0.0074 | Val Acc: 100.00%
+  LR: 5.00e-05
+Epoch 26 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 26 [Train]:  13%|█████▍                                    | 3/23 [00:01<00:07,  2.76it/s, loss=0.105, acc=93.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 26 [Train]:  26%|██████████▉                               | 6/23 [00:01<00:03,  5.24it/s, loss=0.109, acc=96.35%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 26 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.69it/s, loss=0.104, acc=97.15%]
+Epoch 26 [Val]:  25%|██████████                              | 6/24 [00:01<00:03,  5.70it/s, loss=0.000866, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 26 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  8.32it/s, loss=0.00612, acc=100.00%]
+
+Época 26/50
+  Train Loss: 0.1044 | Train Acc: 97.15%
+  Val Loss: 0.0061 | Val Acc: 100.00%
+  LR: 4.69e-05
+Epoch 27 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 27 [Train]:  26%|██████████▉                               | 6/23 [00:02<00:03,  4.56it/s, loss=0.115, acc=96.35%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 27 [Train]:  48%|███████████████████▌                     | 11/23 [00:02<00:01,  6.93it/s, loss=0.188, acc=95.74%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 27 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.28it/s, loss=0.163, acc=96.06%]
+Epoch 27 [Val]:  38%|███████████████▍                         | 9/24 [00:01<00:01,  9.29it/s, loss=0.00128, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 27 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  9.57it/s, loss=0.00772, acc=100.00%]
+
+Época 27/50
+  Train Loss: 0.1633 | Train Acc: 96.06%
+  Val Loss: 0.0077 | Val Acc: 100.00%
+  LR: 4.38e-05
+Epoch 28 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 28 [Train]:   9%|███▌                                     | 2/23 [00:01<00:11,  1.82it/s, loss=0.0413, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+Epoch 28 [Train]:  13%|█████▎                                   | 3/23 [00:01<00:07,  2.82it/s, loss=0.0679, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 28 [Train]:  35%|██████████████▌                           | 8/23 [00:02<00:02,  6.29it/s, loss=0.126, acc=96.09%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 28 [Train]: 100%|████████████████████████████████████████| 23/23 [00:03<00:00,  5.80it/s, loss=0.0869, acc=97.69%]
+Epoch 28 [Val]:  29%|███████████▋                            | 7/24 [00:01<00:02,  8.13it/s, loss=0.000819, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 28 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  8.11it/s, loss=0.00527, acc=100.00%]
+
+Época 28/50
+  Train Loss: 0.0869 | Train Acc: 97.69%
+  Val Loss: 0.0053 | Val Acc: 100.00%
+  LR: 4.07e-05
+Epoch 29 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 29 [Train]:  22%|████████▉                                | 5/23 [00:01<00:04,  4.48it/s, loss=0.0666, acc=98.75%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 29 [Train]: 100%|████████████████████████████████████████| 23/23 [00:04<00:00,  5.68it/s, loss=0.0958, acc=97.55%]
+Epoch 29 [Val]:  38%|███████████████                         | 9/24 [00:01<00:01,  9.49it/s, loss=0.000528, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 29 [Val]: 100%|█████████████████████████████████████████| 24/24 [00:02<00:00,  9.70it/s, loss=0.0049, acc=100.00%]
+
+Época 29/50
+  Train Loss: 0.0958 | Train Acc: 97.55%
+  Val Loss: 0.0049 | Val Acc: 100.00%
+  LR: 3.76e-05
+Epoch 30 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 30 [Train]:  13%|█████▍                                    | 3/23 [00:01<00:07,  2.76it/s, loss=0.088, acc=98.96%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 30 [Train]:  30%|████████████▊                             | 7/23 [00:01<00:02,  6.08it/s, loss=0.115, acc=98.21%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 30 [Train]:  39%|████████████████▍                         | 9/23 [00:02<00:02,  6.75it/s, loss=0.101, acc=98.26%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 30 [Train]: 100%|████████████████████████████████████████| 23/23 [00:04<00:00,  5.71it/s, loss=0.0877, acc=97.83%]
+Epoch 30 [Val]:  38%|███████████████▍                         | 9/24 [00:01<00:01,  9.33it/s, loss=0.00128, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 30 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  8.12it/s, loss=0.00503, acc=100.00%]
+
+Época 30/50
+  Train Loss: 0.0877 | Train Acc: 97.83%
+  Val Loss: 0.0050 | Val Acc: 100.00%
+  LR: 3.46e-05
+Epoch 31 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 31 [Train]:  39%|████████████████                         | 9/23 [00:02<00:02,  6.80it/s, loss=0.0756, acc=98.61%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 31 [Train]: 100%|█████████████████████████████████████████| 23/23 [00:04<00:00,  5.24it/s, loss=0.107, acc=97.83%]
+Epoch 31 [Val]:  38%|███████████████                         | 9/24 [00:01<00:01,  9.65it/s, loss=0.000462, acc=100.00%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 31 [Val]: 100%|████████████████████████████████████████| 24/24 [00:02<00:00,  9.83it/s, loss=0.00502, acc=100.00%]
+
+Época 31/50
+  Train Loss: 0.1069 | Train Acc: 97.83%
+  Val Loss: 0.0050 | Val Acc: 100.00%
+  LR: 3.17e-05
+Epoch 32 [Train]:   0%|                                                                          | 0/23 [00:00<?, ?it/s]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 32 [Train]:   4%|█▊                                       | 1/23 [00:01<00:23,  1.09s/it, loss=0.0757, acc=96.88%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 32 [Train]: 100%|████████████████████████████████████████| 23/23 [00:03<00:00,  5.85it/s, loss=0.0817, acc=98.37%]
+Epoch 32 [Val]:  38%|███████████████▊                          | 9/24 [00:01<00:01,  9.70it/s, loss=0.00425, acc=99.65%]/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/venv_tf/lib/python3.12/site-packages/PIL/JpegImagePlugin.py:873: UserWarning: Image appears to be a malformed MPO file, it will be interpreted as a base JPEG file
+  warnings.warn(
+Epoch 32 [Val]: 100%|█████████████████████████████████████████| 24/24 [00:02<00:00,  8.45it/s, loss=0.00806, acc=99.87%]
+
+Época 32/50
+  Train Loss: 0.0817 | Train Acc: 98.37%
+  Val Loss: 0.0081 | Val Acc: 99.87%
+  LR: 2.88e-05
+
+⚠️  Early stopping activado después de 32 épocas
+  Mejor Val Acc: 100.00%
+
+======================================================================
+ENTRENAMIENTO COMPLETADO
+======================================================================
+Tiempo total: 4.88 minutos
+Mejor Val Acc: 100.00%
+Mejor Val Loss: 0.0099
+======================================================================
+
+[INFO] History guardado en checkpoints/training_history.json
+wandb:
+wandb: Run history:
+wandb:            epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:      global_step ▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇████
+wandb:               lr ███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▂▁▁
+wandb:        train/acc ▁▅▆▇▇▇▇▇▇▇▇████▇▇███████████████
+wandb:  train/batch_acc ▁▅▆▆▇▇▇▇▇▇▇▇▇▇▇▇████▇█▇█▇███████████████
+wandb: train/batch_loss █▇▄▄▂▂▃▂▂▂▁▄▁▃▂▁▂▁▂▂▁▃▂▁▃▃▁▂▁▁▁▂▃▂▁▁▂▂▁▂
+wandb:       train/loss █▄▃▂▂▂▂▂▂▃▂▁▂▂▂▂▂▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁
+wandb:         train/lr ███████████▇▇▇▇▇▇▆▆▆▆▆▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▁▁▁
+wandb:          val/acc ▁▆▅▆▆▇▇▇▆▆▇███▇▇▇▇██████████████
+wandb:  val/acc_cordana ▁█▅█▄▇▇▇████▇▇██▆███████████████
+wandb:               +4 ...
+wandb:
+wandb: Run summary:
+wandb:            epoch 32
+wandb:      global_step 733
+wandb:               lr 3e-05
+wandb:        train/acc 98.36957
+wandb:  train/batch_acc 98.4375
+wandb: train/batch_loss 0.18404
+wandb:       train/loss 0.08169
+wandb:         train/lr 3e-05
+wandb:          val/acc 99.86505
+wandb:  val/acc_cordana 100
+wandb:               +4 ...
+wandb:
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /mnt/c/Users/crist/Documents/PROYECTOS/PROYECTOS UIDE/Tesis/banana_disease_classifier/wandb/offline-run-20251130_210236-c9l4r4cc
+wandb: Find logs at: ./wandb/offline-run-20251130_210236-c9l4r4cc/logs
+
+✅ Entrenamiento completado!
+📁 Resultados en: ./checkpoints
