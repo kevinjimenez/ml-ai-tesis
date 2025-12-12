@@ -279,7 +279,7 @@ def main():
                        help='Usar Test-Time Augmentation')
     parser.add_argument('--output_dir', type=str, default='./evaluation_results')
     parser.add_argument('--device', type=str, default='cuda',
-                       choices=['cuda', 'cpu'])
+                       choices=['cuda', 'mps', 'cpu'])
     
     args = parser.parse_args()
     
@@ -296,29 +296,50 @@ def main():
         config = Config()
         config_dict = checkpoint['config']
         # Reconstruir config desde dict
-        # (simplificado, en producción usar método más robusto)
         classes = config_dict['data']['classes']
+        # Obtener parámetros del modelo desde config
+        model_config = config_dict.get('model', {})
+        model_name = model_config.get('name', 'convnext_base')
+        use_custom_head = model_config.get('use_custom_head', True)
+        hidden_dims = model_config.get('hidden_dims', None)
+        drop_rate = model_config.get('drop_rate', 0.2)
+        drop_path_rate = model_config.get('drop_path_rate', 0.1)
     else:
         # Default classes
         classes = ["cordana", "healthy", "pestalotiopsis", "sigatoka"]
-    
+        model_name = 'convnext_base'
+        use_custom_head = True
+        hidden_dims = None
+        drop_rate = 0.2
+        drop_path_rate = 0.1
+
     print(f"[INFO] Clases: {classes}")
-    
+    print(f"[INFO] Modelo: {model_name}")
+    print(f"[INFO] Custom head: {use_custom_head}, Hidden dims: {hidden_dims}")
+
     # Crear modelo
     # Detectar arquitectura desde checkpoint
     state_dict = checkpoint['model_state_dict']
     num_classes = len(classes)
-    
-    # Intentar inferir nombre del modelo (simplificado)
-    model_name = 'convnext_base'  # Default
-    
+
     model = BananaClassifier(
         model_name=model_name,
         num_classes=num_classes,
-        pretrained=False
+        pretrained=False,
+        drop_rate=drop_rate,
+        drop_path_rate=drop_path_rate,
+        use_custom_head=use_custom_head,
+        hidden_dims=hidden_dims
     )
-    
-    model.load_state_dict(state_dict)
+
+    # Cargar state_dict con strict=False para manejar diferencias en classifier
+    missing_keys, unexpected_keys = model.load_state_dict(state_dict, strict=False)
+
+    if missing_keys:
+        print(f"[WARNING] Missing keys: {missing_keys[:5]}...")  # Mostrar solo primeras 5
+    if unexpected_keys:
+        print(f"[WARNING] Unexpected keys: {unexpected_keys[:5]}...")  # Mostrar solo primeras 5
+
     model = model.to(args.device)
     model.eval()
     
